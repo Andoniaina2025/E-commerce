@@ -1,13 +1,22 @@
-<header>
-    <h1>MY SHOP</h1>
-
-    <nav>
-        <a href="/">Accueil</a>
-
-        <?php for ($i = 0; $i < count($categories); $i++) { ?>
-            <a href="/categories/<?= $categories[$i]['id'] ?>">
-                <?= $categories[$i]['nom'] ?>
-            </a>
-        <?php } ?>
-    </nav>
+<header class="header-area header-sticky">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <nav class="main-nav">
+                    <a href="/" class="logo">
+                        <img src="/assets/images/logo.png" alt="MY SHOP">
+                    </a>
+                    <ul class="nav">
+                        <li><a href="/">Accueil</a></li>
+                        <?php foreach ($categories as $categorie) { ?>
+                            <li><a href="/categorie/<?= $categorie['id'] ?>"><?= e($categorie['nom']) ?></a></li>
+                        <?php } ?>
+                    </ul>
+                    <a class="menu-trigger">
+                        <span>Menu</span>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </div>
 </header>
