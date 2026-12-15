@@ -2,7 +2,7 @@
 
 class ProduitController extends Controller {
     public function fiche($id) {
-        $produit = (new Produit())->find($id);
+        $produit = fiche_produit($id);
 
         if (!$produit) {
             Flight::notFound();

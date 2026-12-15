@@ -5,7 +5,7 @@ class HomeController extends Controller {
         $this->page('home', [
             'titre' => 'Accueil',
             'categories' => (new Categorie())->all(),
-            'produits' => (new Produit())->derniers(6)
+            'produits' => derniers_produits(6)
         ]);
     }
 }

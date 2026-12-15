@@ -6,6 +6,8 @@ CREATE TABLE categorie (
     nom TEXT NOT NULL
 );
 
+DROP TABLE IF EXISTS produit;
+
 CREATE TABLE produit (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     nom TEXT NOT NULL,

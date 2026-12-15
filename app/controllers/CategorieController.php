@@ -12,7 +12,7 @@ class CategorieController extends Controller {
         $this->page('produits', [
             'titre' => $categorie['nom'],
             'categorie' => $categorie,
-            'produits' => (new Produit())->parCategorie($id)
+            'produits' => produits_par_categorie($id)
         ]);
     }
 }
