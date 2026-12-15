@@ -1,3 +1,5 @@
 <?php
 
-// Global helper functions for your E-commerce project
+function e($texte) {
+    return htmlspecialchars((string) $texte, ENT_QUOTES, 'UTF-8');
+}
