@@ -1,0 +1,12 @@
+{
+    "name": "thony/e-commerce",
+    "description": "E-commerce PHP framework",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "require": {
+        "flightphp/core": "^3.19"
+    }
+}

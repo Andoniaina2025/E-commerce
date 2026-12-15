@@ -8,21 +8,21 @@
 
 ## 1. Identification
 
-| Champ | Valeur |
-|---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
-| Branche rendue | `main` |
-| Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Champ                                                   | Valeur                                       |
+| ------------------------------------------------------- | -------------------------------------------- |
+| Promotion / groupe                                      | P19A                                         |
+| Date du TD                                              | 15/12/2027                                   |
+| Dépôt Git (URL)                                         | https://github.com/Andoniaina2025/E-commerce |
+| Branche rendue                                          | `main`                                       |
+| Dernier commit rendu (hash)                             |                                              |
+| Lien vers le dépôt public ou accès donné à l'enseignant |                                              |
 
 ### Membres du groupe
 
-| N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
-|---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| N°  | Nom             | Prénom                  | Numéro d'étudiant | E-mail                   | Identifiant Git (pseudo et e-mail des commits) |
+| --- | --------------- | ----------------------- | ----------------- | ------------------------ | ---------------------------------------------- |
+| 1   | RAFANOMEZANTSOA | Antonio Cyprien         | ETU004966         | thonyw86@gmail.com       | NoSYSTE-m                                      |
+| 2   | ANDRIANJATOVO   | Tolojanahary Andoniaina | ETU005027         | ando.sesamep25@gmail.com | Andoniaina2025                                 |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -32,16 +32,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
-|---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
-| 3 | Fiche produit | | | | |
-| 4 | Backoffice : ajout et liste | | | | |
-| 5 | Backoffice : modification | | | | |
-| 6 | Backoffice : suppression, photos multiples | | | | |
-| 7 | CRUD catégorie, validations | | | | |
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
+| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Antonio               |                   | Fait   |                       |
+| 1     | Table `categorie`, menu issu de la base                           | Andoniaina            |                   | Fait   |                       |
+| 2     | Table `produit`, liste des produits d'une catégorie               | Andoniaina            |                   | Fait   |                       |
+| 3     | Fiche produit                                                     | Andoniaina            |                   | Fait   |                       |
+| 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
+| 5     | Backoffice : modification                                         |                       |                   |        |                       |
+| 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                       |
+| 7     | CRUD catégorie, validations                                       |                       |                   |        |                       |
 
 ---
 
@@ -49,12 +49,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
-|---|---|---|---|---|---|---|---|---|
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
-| | | | | | | | | |
-| | | | | | | | | |
+| Date                 | Début | Fin   | Auteur     | Étape | Travail réalisé                                                        | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
+| -------------------- | ----- | ----- | ---------- | ----- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
+| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1     | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                             |
+|                      |       |       |            |       |                                                                        |                                                                               |           |                                |
+|                      |       |       |            |       |                                                                        |                                                                               |           |                                |
+|                      |       |       |            |       |                                                                        |                                                                               |           |                                |
 
 ---
 
@@ -66,69 +66,76 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
+- **Date et heure :** 15h
+- **Auteur :** Antonio Cyprien RAFANOMEZANTSOA
+- **Outil et modèle :** Gemini
 - **Étape concernée :**
-- **Objectif visé :**
+- **Objectif visé :** Faire marcher github et creer une repositorie
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+comment creer un repositorie sur github et quel sont les commande dans terminal
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
-> ...
+> Ouvrir le formulaire de création
+> Choisir le nom et la visibilité
+> Valider et copier l'URL
+> Cas A : Vous partez d'un nouveau dépôt GitHub (avec README)
+> Cas B : Vous avez déjà un dossier local non lié à GitHub
 
-**Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
+**Utilisation de la réponse :**  `utilisée après modification` 
 
-- **Modifications faites par l'étudiant et raison :**
+- **Modifications faites par l'étudiant et raison :** non modifier
 - **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
-- **Fichier(s) et commit concernés :**
+- **Fichier(s) et commit concernés :** 
 - **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
 
 ### Prompt n° 2
 
-- **Date et heure :**
-- **Auteur :**
-- **Outil et modèle :**
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 15h 30
+- **Auteur :** Andoniaina 
+- **Outil et modèle :** google
+- **Étape concernée :** etape2
+- **Objectif visé :** Afficher une erreur dans la page
 
 **Prompt envoyé :**
 
 ```text
+Comment afficher une erreur sur page php en mvc
 ```
 
 **Réponse de l'IA (résumé) :**
 
-> ...
+> 1. **Contrôleur** : stockez les messages d'erreur de validation dans un tableau `$errors` et passez-le à la vue, ou lancez (`throw`) une exception en cas de problème critique.
+2. **Routeur (`index.php`)** : interceptez les exceptions globales avec un bloc `try/catch` et activez `display_errors` en haut du fichier uniquement pendant le développement.
+3. **Vue** : vérifiez si `$errors` n'est pas vide et affichez les messages proprement dans le HTML avec `htmlspecialchars()`.
 
 **Utilisation de la réponse :**
 
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :**
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :**
+- **Modifications faites par l'étudiant et raison :** erreur non affiche
+- **Vérification :** 
+- **Fichier(s) et commit concernés :** produit
+- **Explication personnelle :** 
 
 *(ajouter autant de blocs que nécessaire)*
 
 ### Récapitulatif des prompts
 
-| N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
-|---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| N°  | Auteur     | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit      |
+| --- | ---------- | ----- | --------------------------------------------- | ----------- |
+| 1   | Antonio    | 0     | telle quelle                                  |             |
+| 2   | Andoniaina | 2     | modifiee                                      | produit.php |
 
 ---
 
 ## 5. Difficultés rencontrées
 
 | Date | Auteur | Étape | Problème (message d'erreur exact) | Cause trouvée | Solution appliquée | Source utilisée (cours, documentation, IA, camarade) |
-|---|---|---|---|---|---|---|
-| | | | | | | |
+| ---- | ------ | ----- | --------------------------------- | ------------- | ------------------ | ---------------------------------------------------- |
+|      |        |       |                                   |               |                    |                                                      |
 
 ---
 
