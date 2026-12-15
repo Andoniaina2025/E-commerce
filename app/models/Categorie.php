@@ -1,19 +1,20 @@
 <?php
 
-class Categorie
-{
+class Categorie {
     private $db;
 
-    public function __construct($db)
-    {
-        $this->db = $db;
+    public function __construct() {
+        $this->db = Flight::db();
     }
 
-    public function all()
-    {
-        $sql = "SELECT * FROM categories ORDER BY id";
-        $stmt = $this->db->query($sql);
+    public function all() {
+        $requete = $this->db->query('SELECT * FROM categorie ORDER BY id');
+        return $requete->fetchAll();
+    }
 
-        return $stmt->fetchAll(PDO::FETCH_ASSOC);
+    public function find($id) {
+        $requete = $this->db->prepare('SELECT * FROM categorie WHERE id = ?');
+        $requete->execute([$id]);
+        return $requete->fetch() ?: null;
     }
 }
